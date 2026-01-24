@@ -24,13 +24,14 @@ if (isset($_POST['login'])) {
             $_SESSION['role']    = $row['role'];
 
             // 4. Redirect
-            if ($row['role'] === 'admin') {
-                header("Location: admin.php");
-            } elseif ($row['role'] === 'vendor') {
-                header("Location: vendor/dashboard.php");
-            } else {
-                header("Location: /asbab/index.php");
-            }
+           if ($row['role'] === 'admin') {
+    header("Location: admin.php");
+} elseif ($row['role'] === 'vendor') {
+    header("Location: vendor/dashboard.php");
+} else {
+    header("Location: index.php");
+}
+
             exit();
 
         } else {

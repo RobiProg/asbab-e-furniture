@@ -1,6 +1,7 @@
 <?php
 session_start();
 include("./server.php");
+
 $categories = [];
 
 $result = mysqli_query($con, "
@@ -22,8 +23,17 @@ if(isset($_POST['cart']))
     {
         header("location:cart.php");
     }
+    
+
 ?>
+<?php if (isset($_GET['vendor_applied'])): ?>
+<div class="alert alert-success max-w-xl mx-auto mt-1">
+    Vendor application submitted successfully. Please wait for admin approval.
+</div>
+<?php endif; ?>
 <?php
+
+
 include("header.php");
 ?>
     

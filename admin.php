@@ -51,6 +51,10 @@ include("./server.php");
                     Logout
                 </a>
             </li>
+            <li>
+                <a href="admin.php?page=vendors" class="block px-4 py-2 rounded text-red-400 hover:bg-gray-700 hover:text-red-500">Vendors</a>
+
+            </li>
 
 
         </ul>
@@ -70,6 +74,11 @@ include("./server.php");
         elseif ($page == "products") {
             include("admin_products.php");
         }
+        elseif ($page == "edit_product") {
+            include("edit_product.php");
+        }
+        elseif ($page=="vendors") include("admin_vendors.php");
+
 
 
         } else {

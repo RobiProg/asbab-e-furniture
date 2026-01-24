@@ -125,6 +125,12 @@ include("./server.php");
             <li>
             <a href="my_orders.php">My Orders</a>
             </li>
+            <?php if ($_SESSION['role'] == 'customer'): ?>
+            <li>
+                <a href="vendor_register.php">Apply to become a Vendor</a>
+            </li>
+            <?php endif; ?>
+
 
             <li>
             <a href="profile.php">Profile</a>
